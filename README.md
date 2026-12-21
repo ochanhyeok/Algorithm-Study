@@ -7,6 +7,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0001-two-sum) |
+| [0283-move-zeroes](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -18,6 +19,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0283-move-zeroes) |
 | [1768-merge-strings-alternately](https://github.com/ochanhyeok/Algorithm-Study/tree/master/1768-merge-strings-alternately) |
 ## String
 |  |
