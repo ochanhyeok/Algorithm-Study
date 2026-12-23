@@ -9,6 +9,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0001-two-sum](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0001-two-sum) |
 | [0283-move-zeroes](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0643-maximum-average-subarray-i) |
+| [1732-find-the-highest-altitude](https://github.com/ochanhyeok/Algorithm-Study/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,8 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0643-maximum-average-subarray-i) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/ochanhyeok/Algorithm-Study/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
