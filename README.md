@@ -50,4 +50,16 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/ochanhyeok/Algorithm-Study/tree/master/1732-find-the-highest-altitude) |
+## Design
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0933-number-of-recent-calls) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/ochanhyeok/Algorithm-Study/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
